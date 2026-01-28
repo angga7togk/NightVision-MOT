@@ -1,0 +1,19 @@
+name: NightVision
+main: com.angga7togk.nightvision.NightVision
+version: 1.0.0
+api: ["1.0.0"]
+author: angga7togk
+description: NightVision Nukkit MOT Plugin
+
+commands:
+  nightvision:
+    description: Toggle Night Vision
+    usage: /nightvision
+    permission: nightvision.use
+    aliases:
+      - nv
+
+permissions:
+  nightvision.use:
+    description: Permission to use the /nightvision command
+    default: op
